@@ -81,11 +81,6 @@
 
 ---
 
-## Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/nithish-1622/nithish-1622/output/github-contribution-grid-snake.svg" />
-</p>
 
 ## 3D Contribution Calendar
 
